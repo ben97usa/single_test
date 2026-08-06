@@ -1,0 +1,9 @@
+# V21 stays local/production-only: it hard-codes real lab credentials
+# (BMC password, RACKLOG SMB password) and must never be pushed to GitHub.
+single_test_runner.py
+
+__pycache__/
+*.pyc
+
+# Local Claude Code tool/IDE settings, not part of the project.
+.claude/
